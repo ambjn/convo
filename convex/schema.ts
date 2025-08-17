@@ -1,13 +1,13 @@
 import { defineSchema, defineTable } from 'convex/server';
 import { v } from 'convex/values';
 
-export const Groups = {
+const Groups = {
     description: v.string(),
     icon_url: v.string(),
     name: v.string()
 }
 
-export const Messages = {
+const Messages = {
     group_id: v.id("groups"),
     content: v.string(),
     user: v.string(),
